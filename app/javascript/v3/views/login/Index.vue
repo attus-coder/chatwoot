@@ -398,20 +398,25 @@ export default {
 
 <template>
   <main
-    class="flex flex-col w-full min-h-screen py-20 bg-n-brand/5 dark:bg-n-background sm:px-6 lg:px-8"
+    class="flex flex-col w-full min-h-screen py-12 sm:py-16 bg-n-brand/5 dark:bg-n-background sm:px-6 lg:px-8"
+    style="background-image: radial-gradient(circle at top, rgba(141, 159, 208, 0.22), transparent 42%);"
   >
-    <section class="max-w-5xl mx-auto">
-      <img
-        :src="globalConfig.logo"
-        :alt="globalConfig.installationName"
-        class="block w-auto h-8 mx-auto dark:hidden"
-      />
-      <img
-        v-if="globalConfig.logoDark"
-        :src="globalConfig.logoDark"
-        :alt="globalConfig.installationName"
-        class="hidden w-auto h-8 mx-auto dark:block"
-      />
+    <section class="max-w-5xl mx-auto text-center">
+      <div
+        class="inline-flex items-center justify-center p-3 mb-3 bg-white rounded-2xl shadow-sm ring-1 ring-[#2F509E]/15 dark:bg-n-solid-2"
+      >
+        <img
+          :src="globalConfig.logo"
+          :alt="globalConfig.installationName"
+          class="block w-20 h-20 object-contain dark:hidden"
+        />
+        <img
+          v-if="globalConfig.logoDark"
+          :src="globalConfig.logoDark"
+          :alt="globalConfig.installationName"
+          class="hidden w-20 h-20 object-contain dark:block"
+        />
+      </div>
       <h2 class="mt-6 text-3xl font-medium text-center text-n-slate-12">
         {{ replaceInstallationName($t('LOGIN.TITLE')) }}
       </h2>
@@ -458,7 +463,7 @@ export default {
     <!-- Regular Login Section -->
     <section
       v-else
-      class="bg-white shadow sm:mx-auto mt-11 sm:w-full sm:max-w-lg dark:bg-n-solid-2 p-11 sm:shadow-lg sm:rounded-lg"
+      class="bg-white border border-[#2F509E]/15 shadow-sm sm:mx-auto mt-8 sm:w-full sm:max-w-lg dark:bg-n-solid-2 p-8 sm:p-11 sm:shadow-lg sm:rounded-2xl"
       :class="{
         'mb-8 mt-15': !showGoogleOAuth,
         'animate-wiggle': loginApi.hasErrored,

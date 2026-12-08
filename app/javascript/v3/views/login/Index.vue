@@ -406,13 +406,13 @@ export default {
         class="inline-flex items-center justify-center p-3 mb-3 bg-white rounded-2xl shadow-sm ring-1 ring-[#2F509E]/15 dark:bg-n-solid-2"
       >
         <img
-          :src="globalConfig.logo"
-          :alt="globalConfig.installationName"
+          :src="'/brand-assets/logo.svg'"
+          :alt="'Grupo Guardian'"
           class="block w-20 h-20 object-contain dark:hidden"
         />
         <img
           v-if="globalConfig.logoDark"
-          :src="globalConfig.logoDark"
+          :src="'/brand-assets/logo_dark.svg'"
           :alt="globalConfig.installationName"
           class="hidden w-20 h-20 object-contain dark:block"
         />
